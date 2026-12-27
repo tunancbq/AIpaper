@@ -1,4 +1,8 @@
-# 复旦&中科院联袂打造，InternVideo2重塑视频理解新标杆，跨模态学习引领行业风向 
+# InternVideo2 如何把视频、音频与文本联系起来？
+
+[返回知识库](../../README.md) · [仓库内 PDF](../../论文PDF合集/INTERNVIDEO2%20%20SCALING%20VIDEO%20FOUNDATION%20MODELS%20FOR.pdf) · [全双工模型怎样同时处理声音和画面？](../multimodal/duplex.md)
+
+> **2024 年旧文**　同一段开门视频，补回被遮住的画面、找出匹配的声音、回答“谁先走进房间”，需要三种不同的训练信号。沿着掩码建模、跨模态对齐、下一词元预测这三个阶段读，留意每一步新增了什么监督。
 
 ## 引言：视频理解的新篇章——InternVideo2的介绍
 
@@ -11,7 +15,7 @@
 - 论文标题：INTERNVIDEO2: SCALING VIDEO FOUNDATION MODELS FOR MULTIMODAL VIDEO UNDERSTANDING
 - 机构：OpenGVLab, Shanghai AI Laboratory, Zhejiang University, The University of Hong Kong, Nanjing University, Fudan University, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences
 - 论文链接：[https://arxiv.org/pdf/2403.15377.pdf](https://arxiv.org/pdf/2403.15377.pdf)
-- 项目地址：[https://github.com/OpenGVLab/InternVideo2](https://github.com/OpenGVLab/InternVideo2)
+- 项目地址：[https://github.com/OpenGVLab/InternVideo](https://github.com/OpenGVLab/InternVideo)
 
 ## InternVideo2模型架构：三阶段的渐进式学习方法
 
@@ -99,5 +103,4 @@ InternVideo2模型的训练数据包括来自不同来源的视频，这些视�
 
 为了减轻训练数据中的偏见并确保公平性，需要采取积极的措施。这可能包括使用更加多样化和平衡的数据集、对数据进行仔细的审查和预处理以消除偏见，以及开发和应用算法来识别和纠正模型中的偏见。此外，对模型的输出进行监控和评估，以确保其在现实世界应用中不会产生不公正或歧视性的影响，也是非常重要的。
 
-总之，训练数据中的偏见问题不仅影响模型的性能，还可能对社会产生深远的影响。因此，在开发和部署视频理解模型时，确保训练数据的质量和公平性是至关重要的。 
-
+总之，训练数据中的偏见问题不仅影响模型的性能，还可能对社会产生深远的影响。因此，在开发和部署视频理解模型时，确保训练数据的质量和公平性是至关重要的。
