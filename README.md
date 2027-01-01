@@ -8,6 +8,7 @@
 
 | 如果你想弄清楚…… | 建议先看 | 再看 |
 | --- | --- | --- |
+| 猜对了波斯猫，为什么兔子也在前五？ | [ImageNet 重赛里的复核规则](./notes/vision/imagenet-rematch.md) | [Linear Indexer 的候选重排](./notes/inference/linear-indexer.md) |
 | 预测下一个词元，为什么会学到棋盘状态？ | [钥匙在谁手里](./notes/language/next-token.md) | [线性表征的起源](./notes/language/linear-representations.md) |
 | 读长文档时怎样少算，又尽量不漏证据？ | [Linear Indexer 的 64 次点积](./notes/inference/linear-indexer.md) | [推理时怎样分配计算预算](./notes/inference/scaling.md) |
 | 生成一段视频之后，程序怎么知道世界变了？ | [World2Code 里的椅子](./notes/world/world2code.md) | [SCAPE 里的蓝门](./notes/world/scape.md) |

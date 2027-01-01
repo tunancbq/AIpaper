@@ -18,6 +18,10 @@
 - [LingBot-World 与 SCAPE](./world/scape.md)　从视频读取地标，用条件控制故事转场。
 - [DangerWorld](./world/dangerworld.md)　从生成的危险场景找到更安全的驾驶轨迹。
 
+## 计算机视觉
+
+- [ImageNet 重赛：认波斯猫，为什么要看兔子的分数？](./vision/imagenet-rematch.md)　从费舍尔向量到候选复核，用逐图预测记录区分共同上榜和真正认错。
+
 ## 多模态与实时交互
 
 - [InternVideo2](./multimodal/internvideo2.md)　2024 年旧文。视频基础模型的三个训练阶段。
